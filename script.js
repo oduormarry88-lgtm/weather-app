@@ -1,5 +1,5 @@
 
-const apiKey = '2c3842a2766e3207d45f0a5dcc86631e';
+const apiKey = ;
 const apiUrl = 'https://api.openweathermap.org/data/2.5/weather';
 
 const locationInput = document.getElementById('locationInput');
